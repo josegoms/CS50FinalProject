@@ -1,0 +1,7 @@
+pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
+pip install browserdriver
+pip install tqdm
+pip install colorama
+pip install rich
+pip install pytest
+pip install python-dotenv
